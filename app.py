@@ -4,9 +4,9 @@ import os
 import streamlit as st
 from openai import OpenAI
 
-st.set_page_config(page_title="Mandala Art Generator", page_icon="🌀", layout="centered")
+st.set_page_config(page_title="Mandala Art Generator - Nudge Workshop", page_icon="🌀", layout="centered")
 
-st.title("🌀 Mandala Art Generator")
+st.title("🌀 Mandala Art Generator - Nudge Workshop")
 st.caption("Enter one word for inspiration and generate a clean black-and-white mandala image you can print.")
 
 st.info(
